@@ -53,7 +53,7 @@ class CartPage extends StatelessWidget {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Text("Mazen"),
+               
                 Text(
                   "Total Amounttt: ${value.cartData?.totalPrice}",
                   style: TextStyle(
